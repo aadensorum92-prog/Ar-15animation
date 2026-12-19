@@ -227,7 +227,7 @@ class Ar15FilamentEngine(
         }
 
         // 5. High-Precision Shadow Filtering + Dithering (eliminates dark studio gradient banding)
-        view.shadowType = View.ShadowType.PCF
+        view.setShadowType(View.ShadowType.PCF)
         view.dithering = View.Dithering.TEMPORAL
         view.isPostProcessingEnabled = true
     }
