@@ -54,7 +54,7 @@ android {
 }
 
 dependencies {
-    val filamentVersion = "1.81.2"
+    val filamentVersion = "1.75.0"
     val composeBom = platform("androidx.compose:compose-bom:2025.02.00")
 
     // Google Filament PBR Engine (Vulkan + OpenGL ES 3.0+, verified Maven Central release)
